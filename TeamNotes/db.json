@@ -1,0 +1,107 @@
+{
+  "users": [
+    { "id": "u1", "displayName": "Alex Rivera", "team": "Product" },
+    { "id": "u2", "displayName": "Sam Chen", "team": "Engineering" },
+    { "id": "u3", "displayName": "Jordan Lee", "team": "Design" },
+    { "id": "u4", "displayName": "Casey Morgan", "team": "Engineering" },
+    { "id": "u5", "displayName": "Riley Brooks", "team": "Ops" }
+  ],
+  "notes": [
+    {
+      "id": "n1",
+      "title": "Sprint retro — API migration",
+      "body": "Collect blockers from the payments service cutover. Ask infra for latency graphs before Friday.",
+      "userId": "u1",
+      "isFavorite": true,
+      "updatedAt": "2026-05-02T14:20:00.000Z"
+    },
+    {
+      "id": "n2",
+      "title": "Customer interview #12",
+      "body": "SMB admin wants bulk export + audit trail. Tag as roadmap candidate for Q3.",
+      "userId": "u2",
+      "isFavorite": false,
+      "updatedAt": "2026-05-03T09:10:00.000Z"
+    },
+    {
+      "id": "n3",
+      "title": "Design tokens draft",
+      "body": "Spacing scale still inconsistent on settings modals. Align with new radius tokens in Figma library v4.",
+      "userId": "u3",
+      "isFavorite": true,
+      "updatedAt": "2026-05-04T11:45:00.000Z"
+    },
+    {
+      "id": "n4",
+      "title": "On-call handoff",
+      "body": "PagerDuty rotation swaps Monday. Document runbook for queue depth alerts (link in wiki).",
+      "userId": "u5",
+      "isFavorite": false,
+      "updatedAt": "2026-05-04T16:02:00.000Z"
+    },
+    {
+      "id": "n5",
+      "title": "Tech debt parking lot",
+      "body": "Flaky e2e on invitations flow. Timebox 2h spike next week; do not expand scope.",
+      "userId": "u4",
+      "isFavorite": false,
+      "updatedAt": "2026-05-05T08:30:00.000Z"
+    },
+    {
+      "id": "n6",
+      "title": "Launch checklist — internal beta",
+      "body": "Verify feature flags in staging, smoke test SSO, confirm analytics events fire for note_created.",
+      "userId": "u1",
+      "isFavorite": true,
+      "updatedAt": "2026-05-05T13:55:00.000Z"
+    },
+    {
+      "id": "n7",
+      "title": "Notes from leadership sync",
+      "body": "Need clearer ownership on search relevance. Product to draft one-pager by Wed.",
+      "userId": "u2",
+      "isFavorite": false,
+      "updatedAt": "2026-05-06T10:12:00.000Z"
+    },
+    {
+      "id": "n8",
+      "title": "Accessibility quick wins",
+      "body": "Sidebar filter select missing label association. Grid cards need focus ring pass.",
+      "userId": "u3",
+      "isFavorite": false,
+      "updatedAt": "2026-05-06T15:40:00.000Z"
+    },
+    {
+      "id": "n9",
+      "title": "Incident follow-up",
+      "body": "Postmortem action items: add retry budget dashboard, tighten timeout on read path.",
+      "userId": "u4",
+      "isFavorite": true,
+      "updatedAt": "2026-05-07T09:05:00.000Z"
+    },
+    {
+      "id": "n10",
+      "title": "Hiring panel debrief",
+      "body": "Strong system design signal. Follow-up on communication style with HM before offer.",
+      "userId": "u1",
+      "isFavorite": false,
+      "updatedAt": "2026-05-07T12:18:00.000Z"
+    },
+    {
+      "id": "n11",
+      "title": "Vendor renewal",
+      "body": "Contract ends end of month. Legal already looped; finance needs cost center confirmation.",
+      "userId": "u5",
+      "isFavorite": false,
+      "updatedAt": "2026-05-08T07:50:00.000Z"
+    },
+    {
+      "id": "n12",
+      "title": "UX copy tweaks",
+      "body": "Replace jargon in empty state. Mention keyboard shortcut for search in tooltip.",
+      "userId": "u3",
+      "isFavorite": false,
+      "updatedAt": "2026-05-08T14:22:00.000Z"
+    }
+  ]
+}

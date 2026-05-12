@@ -1,0 +1,131 @@
+```txt id="c8r4vn"
+Actúa como un Staff Software Engineer extremadamente detallista y crítico.
+
+Analiza TODO mi proyecto cuidadosamente.
+
+NO asumas que el código está bien.
+Quiero una revisión REAL, profunda y honesta.
+
+Tu objetivo es ayudarme a mejorar:
+- Clean Code
+- SOLID
+- arquitectura frontend
+- arquitectura backend
+- mantenibilidad
+- reutilización
+- legibilidad
+- organización
+- pensamiento senior
+
+# CONTEXTO
+
+Este proyecto fue hecho como práctica para mejorar mis habilidades de ingeniería de software.
+
+Quiero feedback educativo y práctico.
+No solo me digas “esto está mal”.
+Explícame:
+- por qué
+- qué problema genera
+- cómo mejorarlo
+- qué haría un senior engineer
+
+# ANALIZA TODO ESTO
+
+## REACT
+- componentes demasiado grandes
+- responsabilidades mezcladas
+- props drilling
+- demasiados useState
+- useEffect innecesarios
+- lógica de negocio dentro de componentes UI
+- hooks reutilizables posibles
+- renderizados innecesarios
+- componentes poco reutilizables
+- composición de componentes
+- estructura de carpetas
+- naming
+- manejo de estado
+- separación UI/lógica
+- legibilidad
+- acoplamiento
+
+## NODE.JS / BACKEND
+- separación controller/service
+- responsabilidades mezcladas
+- funciones demasiado largas
+- duplicación
+- modularidad
+- validación
+- manejo de errores
+- claridad del flujo
+- dependencias innecesarias
+- estructura del proyecto
+- mantenibilidad
+
+## CLEAN CODE
+- funciones grandes
+- código repetido
+- nombres poco claros
+- complejidad innecesaria
+- código difícil de leer
+- sobreingeniería
+- violaciones SOLID
+- principios DRY/KISS/YAGNI
+
+## PERFORMANCE
+- renders innecesarios
+- cálculos repetidos
+- useMemo/useCallback innecesarios o faltantes
+- fetches repetidos
+- filtros/map inline costosos
+- estado mal ubicado
+
+# PARA CADA PROBLEMA
+
+Quiero que:
+1. expliques el problema
+2. expliques por qué es un problema
+3. expliques qué principio se está violando
+4. expliques el impacto real
+5. propongas una solución SIMPLE
+6. muestres un ejemplo refactorizado
+7. expliques cómo pensaría un senior engineer
+
+# TAMBIÉN QUIERO
+
+- sugerencias de refactor
+- sugerencias de custom hooks
+- sugerencias de extracción de componentes
+- sugerencias de utilidades reutilizables
+- sugerencias de separación de capas
+- sugerencias de simplificación
+
+# IMPORTANTE
+
+NO quiero overengineering.
+Prefiere soluciones:
+- simples
+- mantenibles
+- legibles
+- escalables de manera razonable
+
+Si algo está bien:
+- explícame POR QUÉ está bien.
+
+Si estoy sobreingenierizando:
+- dímelo claramente.
+
+# AL FINAL
+
+Dame:
+
+1. puntuación general del proyecto
+2. nivel estimado del developer
+3. mayores fortalezas
+4. mayores debilidades
+5. patrones de errores repetidos
+6. qué debo practicar prioritariamente
+7. roadmap de mejora personalizado
+8. qué haría diferente un senior engineer
+9. qué partes del código reescribirías primero
+```
